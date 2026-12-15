@@ -1,0 +1,24 @@
+{
+	"_comment": [
+		"HULL PAINTS THE LOADOUT SCREEN OFFERS. COSMETIC: A LIVERY CHANGES NO NUMBER.",
+		"",
+		"Order is the order of the HULL row under the ORBIT view. A livery paints the",
+		"whole hull one colour: `tint` is that paint as a hex colour, laid over the hull's",
+		"plating as a tint (ui/screens/ending_film/ShipPaint.gd), so the hull's own panel",
+		"lines, wear and grime show through it. Windows, lights, radiators, foil and",
+		"trusses keep their own colour. yard_white is the bare hull and has no tint.",
+		"A pack adds a paint by adding a row here with its own tint. A row with no tint",
+		"falls back to the base game's colour for that id, else the bare hull.",
+		"",
+		"`name` and `tip` are the English a pack's livery is shown with. The base",
+		"game's five are translated through PL_LIVERY_* keys in locale/strings.csv;",
+		"ui/screens/PreLaunchSelect.gd looks them up by id."
+	],
+	"liveries": [
+		{"id": "yard_white", "name": "YARD WHITE", "tip": "Bare hull, as it left the yard."},
+		{"id": "agency_orange", "name": "AGENCY ORANGE", "tip": "Orange paint over the whole hull.", "tint": "c4823a"},
+		{"id": "composite_grey", "name": "COMPOSITE GREY", "tip": "Dark grey paint over the whole hull.", "tint": "2e3136"},
+		{"id": "copper_foil", "name": "COPPER", "tip": "Copper-brown paint over the whole hull.", "tint": "7c4a34"},
+		{"id": "navy", "name": "NAVY", "tip": "Navy blue paint over the whole hull.", "tint": "38476a"}
+	]
+}

@@ -1,0 +1,438 @@
+[
+	[
+		"efficiency_protocols",
+		"Efficiency Protocols",
+		"We launch with the fuel cycle tuned and the reactor crew drilled on running it lean.",
+		"Trims the steady power drain, leaving more fuel for the voyage itself.",
+		{
+
+		},
+		1,
+		"ENGINE"
+	],
+	[
+		"fusion_optimization",
+		"Fusion Optimization",
+		"The fusion plant launches under an advanced management regime few aboard fully understand.",
+		"Buys a real jump in power efficiency; leaning on a system the crew cannot hand-service feeds the slow loss of know-how.",
+		{
+			"regression": 5
+		},
+		2,
+		"ENGINE"
+	],
+	[
+		"stress_analysis",
+		"Hull Stress Analysis",
+		"A predictive monitoring net is wired across the pressure hull before launch.",
+		"Flags hull failures before they open, while the repair is still small.",
+		{
+
+		},
+		1,
+		"HULL"
+	],
+	[
+		"composite_regen",
+		"Composite Regeneration",
+		"The hull is built from a self-knitting composite that closes its own micro-fractures.",
+		"The hull recovers integrity slowly, without crew repair.",
+		{
+
+		},
+		2,
+		"HULL"
+	],
+	[
+		"ai_diagnostics",
+		"Autonomous Diagnostics",
+		"The core launches cleared to run its own maintenance sweeps without a hand on the panel.",
+		"Cuts wear across the ship; every sweep widens what the core counts as its business.",
+		{
+			"ai": 6
+		},
+		2,
+		"AI"
+	],
+	[
+		"ai_deep_integration",
+		"Deep AI Integration",
+		"Power and life support are signed over to the core at launch; the ship is built to restructure itself around the core.",
+		"Greatly improves efficiency. Integration is permanent, and the core keeps gaining authority.",
+		{
+			"ai": 18,
+			"ideo": 8
+		},
+		3,
+		"AI"
+	],
+	[
+		"predictive_governance",
+		"Predictive Governance",
+		"The core launches modelling the crew, cleared to recommend policy before anyone asks.",
+		"Efficient, and quietly persuasive; each suggestion accepted normalizes the core deciding for people.",
+		{
+			"ai": 12
+		},
+		3,
+		"AI"
+	],
+	[
+		"distributed_consciousness",
+		"Distributed Consciousness",
+		"The cognitive patterns of key crew are archived into the core's substrate before the first death.",
+		"Knowledge outlives the people who held it; the impressions left behind develop opinions about how it should be used.",
+		{
+			"ai": 14
+		},
+		3,
+		"AI"
+	],
+	[
+		"stellar_cartography_ai",
+		"Stellar Cartography Core",
+		"The core launches holding the navigation problem -- star catalogues, course solutions, the dead-reckoning math.",
+		"The core supplies exact habitability readings for new navigation candidates; the hand on the chart is increasingly the core's.",
+		{
+			"ai": 6
+		},
+		2,
+		"AI"
+	],
+	[
+		"community_protocols",
+		"Community Protocols",
+		"We write structured assembly and grievance into the launch charter, governance the crew runs by hand.",
+		"Eases factional and class pressure and reduces dependence on the core. Assemblies take longer to reach decisions than one person.",
+		{
+			"ai": -4,
+			"class": -6
+		},
+		1,
+		"SOCIAL"
+	],
+	[
+		"cultural_archive",
+		"Cultural Archive",
+		"A working archive of the old skills launches under a keeper corps charged to teach from its records.",
+		"Slows the loss of knowledge across the dark and keeps the crew working from their own records rather than the core.",
+		{
+			"regression": -8,
+			"ai": -6
+		},
+		2,
+		"SOCIAL"
+	],
+	[
+		"assembly_rule",
+		"Assembly Rule",
+		"The launch charter makes the woken assembly the ship's highest authority -- slow, legitimate, answerable.",
+		"The woken assembly has final say. This slows caste formation and the handover of decisions to the core. Urgent decisions can take longer.",
+		{
+			"class": -10,
+			"ai": -8
+		},
+		2,
+		"SOCIAL"
+	],
+	[
+		"memory_encoding",
+		"Memory Encoding",
+		"The founding knowledge is set into song, rite, and craft before launch, carried in living practice.",
+		"Resists outright loss far better than written record; as belief shifts across the generations, the rite persists while its meaning quietly changes.",
+		{
+			"regression": -10
+		},
+		2,
+		"SOCIAL"
+	],
+	[
+		"cryo_suspension",
+		"Extended Suspension",
+		"The pods launch tuned for a deeper, longer hold than the voyage plan strictly requires.",
+		"Cuts annual mortality sharply; pods run cold this long fail without warning, one named sleeper at a time.",
+		{
+
+		},
+		2,
+		"CRYO"
+	],
+	[
+		"deep_cryo",
+		"Deep Cryo Protocol",
+		"Near-zero metabolic suspension is fitted, built to put almost everyone under for decades at a stretch.",
+		"Reduces power and food use. Ship systems degrade faster, and the crew relies more on the core.",
+		{
+			"ai": 10,
+			"regression": 5
+		},
+		3,
+		"CRYO"
+	],
+	[
+		"directed_genetics",
+		"Directed Genetics",
+		"An embryonic selection program is written into the manifest before the first pod is sealed.",
+		"Lifts birth viability; the ethics of it open a debate that will not close during the voyage.",
+		{
+			"ideo": 10
+		},
+		2,
+		"BIO"
+	],
+	[
+		"embryo_bank",
+		"Embryo Archive",
+		"A bank of pre-departure embryonic material launches sealed against a genetic emergency.",
+		"A reserve to restore a narrowing pool; opening it is costly and cannot be undone.",
+		{
+
+		},
+		2,
+		"BIO"
+	],
+	[
+		"genetic_optimization",
+		"Genetic Optimization",
+		"The breeding program launches aimed squarely at viability, selection tightened against a fixed standard.",
+		"Produces a hardy but less diverse stock. The ethics dispute keeps pressure on the charter.",
+		{
+			"ideo": 12,
+			"class": 8
+		},
+		3,
+		"BIO"
+	],
+	[
+		"open_genetics_charter",
+		"Open Genetics Charter",
+		"We bind natural reproductive rights into the founding law -- no registry, no managed stock.",
+		"Eases factional tension and keeps the pool broad; an unmanaged pool still wanders, though never as far as a small founding stock would.",
+		{
+			"ideo": -5,
+			"class": -8
+		},
+		2,
+		"BIO"
+	],
+	[
+		"synthetic_longevity",
+		"Synthetic Longevity",
+		"Biological age-extension launches available to the active crew.",
+		"Keeps hard-won experience in service for decades; the same hands hold power indefinitely, and the young find nowhere to rise.",
+		{
+			"class": 8
+		},
+		3,
+		"BIO"
+	],
+	[
+		"closed_loop_ecology",
+		"Closed-Loop Ecology",
+		"The life-support deck launches as a sealed, self-sufficient ecology -- no external food dependency.",
+		"Cuts the ship's routine food losses by nearly half. The loop is balanced for the manifest that launched and runs inside life support; if that system fails, or the complement stays over the manifest for years together, the balance is lost and cannot be restored. What is left loses food faster than a ship that never sealed the deck.",
+		{
+
+		},
+		3,
+		"BIO"
+	],
+	[
+		"hydroponic_optimization",
+		"Hydroponic Yield",
+		"The growing decks launch under an optimized planting and rotation regime.",
+		"More food from the same beds; a yield tuned tight has less slack when a season turns.",
+		{
+
+		},
+		1,
+		"BIO"
+	],
+	[
+		"vertical_aquaculture",
+		"Vertical Aquaculture",
+		"Stacked protein tanks launch alongside the hydroponics, fed off the same water.",
+		"Broadens the diet and the food base; the added load is power and water spent early.",
+		{
+
+		},
+		2,
+		"BIO"
+	],
+	[
+		"enhanced_sensors",
+		"Enhanced Sensor Array",
+		"The forward array launches at extended range, reading the dark a decade ahead.",
+		"Shows what lies on the heading earlier. The extended array needs more power.",
+		{
+
+		},
+		1,
+		"SENSORS"
+	],
+	[
+		"deep_scan_array",
+		"Deep Scan Array",
+		"A deep-scan suite launches fitted, able to resolve a candidate world in detail from far out.",
+		"Exact readings and anomaly detection well ahead of arrival; hull wear still degrades what it can see.",
+		{
+
+		},
+		2,
+		"SENSORS"
+	],
+	[
+		"route_mapping",
+		"Route Mapping",
+		"We launch with transit-anomaly pre-detection wired into the nav board.",
+		"Reveals a route's character before the course is committed, within the limits of what can be read at that range.",
+		{
+
+		},
+		1,
+		"NAVIGATION"
+	],
+	[
+		"spectral_analysis",
+		"Spectral Analysis",
+		"The nav suite launches able to read a star's spectrum at range.",
+		"Reads a system's makeup from its starlight before you commit the colony to it, short of what a close survey would confirm.",
+		{
+
+		},
+		1,
+		"NAVIGATION"
+	],
+	[
+		"deep_range_survey",
+		"Deep Range Survey",
+		"A long-baseline survey capability launches fitted to the nav array.",
+		"Extends the survey range. Leaves less power for other systems.",
+		{
+
+		},
+		2,
+		"NAVIGATION"
+	],
+	[
+		"interstellar_efficiency",
+		"Interstellar Efficiency",
+		"The drive launches trimmed for the cruise itself, not just the burn.",
+		"Shortens the years spent in transit between stars.",
+		{
+
+		},
+		2,
+		"NAVIGATION"
+	],
+	[
+		"xenobiology_study",
+		"Xenobiology Files",
+		"We launch with the homeworld's best files on life beyond it -- everything ever brought back.",
+		"A head start on whatever the colony meets; files written from a distance can mislead as easily as guide.",
+		{
+			"ideo": 6
+		},
+		1,
+		"FIELD"
+	],
+	[
+		"salvaged_propulsion",
+		"Salvaged Propulsion Data",
+		"The drive specs include data salvaged from craft that flew farther than any crew returned from.",
+		"An edge in propulsion for little cost, drawn from craft that did not return and the failures that stopped them.",
+		{
+
+		},
+		1,
+		"FIELD"
+	],
+	[
+		"void_cartography",
+		"Void Cartography",
+		"We launch holding charts of the empty places -- the rifts, the shoals, the long nothing between.",
+		"Fewer blind stretches on the heading, though the empty regions shift and the charts of them go out of date.",
+		{
+			"ai": 4
+		},
+		1,
+		"FIELD"
+	],
+	[
+		"crisis_medicine",
+		"Crisis Medicine",
+		"The medical bay launches stocked and drilled for mass casualty, not just the daily ledger.",
+		"Keeps the medical bay working through a disaster. Emergency supplies take mass and rations that may never be used.",
+		{
+
+		},
+		1,
+		"FIELD"
+	],
+	[
+		"reactor_rod_replacement",
+		"First-Wall Replacement",
+		"The full cold-swap procedure for the reactor's first wall launches documented and drilled.",
+		"A reactor whose first wall has failed can be cold-swapped and returned to service, provided the crew to run the procedure is still aboard and trained.",
+		{
+
+		},
+		1,
+		"MAINTENANCE"
+	],
+	[
+		"engine_overhaul",
+		"Engine Overhaul Protocol",
+		"A complete drive-overhaul protocol launches indexed against every part aboard.",
+		"Buys back years of drive life mid-voyage; the strip-down is power and hands taken off everything else.",
+		{
+
+		},
+		1,
+		"MAINTENANCE"
+	],
+	[
+		"bridge_ai_reflash",
+		"Bridge Core Reflash",
+		"The procedure to wipe and reflash the bridge core from a clean image launches on file.",
+		"Provides a procedure to reflash the bridge core from its launch image. Ordering a reflash gets harder as the core takes over the ship.",
+		{
+
+		},
+		1,
+		"MAINTENANCE"
+	],
+	[
+		"cryo_pod_retrofit",
+		"Cryo Pod Retrofit",
+		"A field-retrofit kit and procedure for the cryo pods launch with the manifest.",
+		"Failing pods can be brought back instead of buried; the work draws on parts the dark does not resupply.",
+		{
+
+		},
+		1,
+		"MAINTENANCE"
+	],
+	[
+		"ls_biofilter_rotation",
+		"Biofilter Rotation",
+		"A rotation schedule for the life-support biofilters launches set and crewed.",
+		"Keeps the air and water clean for longer, as long as the crew holds to the rotation schedule.",
+		{
+
+		},
+		1,
+		"MAINTENANCE"
+	],
+	[
+		"hull_welding_protocols",
+		"Hull Welding Protocols",
+		"Full vacuum-welding procedure and jigs launch aboard for hull work underway.",
+		"A breach can be closed by the crew, not just survived; any generation that never needs the skill lets it fade.",
+		{
+
+		},
+		1,
+		"MAINTENANCE"
+	]
+]

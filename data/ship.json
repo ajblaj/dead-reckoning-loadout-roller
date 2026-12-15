@@ -1,0 +1,80 @@
+[
+	[
+		"wide_core",
+		"A Large Computer Core",
+		"We fitted the full computer core.",
+		"A full computer core, rated to run every system at once. More of the ship depends on it for routine work.",
+		{
+			"ai": 12
+		},
+		3,
+		"BRIDGE/CORE"
+	],
+	[
+		"manual_hull",
+		"Manual Controls Throughout",
+		"We keep our hands on the ship. What the core could run, the crew runs instead.",
+		"Manual controls on every critical system keep the work in the crew's hands. If those skills are lost, there is no automation to take over.",
+		{
+			"ai": -8,
+			"regression": 5
+		},
+		-1,
+		"BRIDGE/CORE"
+	],
+	[
+		"deep_cryo_banks",
+		"Expanded Cryo Banks",
+		"We built the cryo banks out to keep most of the crew under for the whole run.",
+		"Cryo capacity to suspend most of the complement for the full transit. Fewer are awake to feed or to lose, and waking order becomes a managed schedule.",
+		{
+			"class": 8
+		},
+		2,
+		"CRYO BANKS"
+	],
+	[
+		"thin_hull",
+		"A Light Hull",
+		"We cut hull weight to make the run in fewer years.",
+		"Reduced hull mass for higher cruise speed: the transit is shorter, and the hull takes impact and wear less well.",
+		{
+			"class": 5
+		},
+		-2,
+		"HULL"
+	],
+	[
+		"heavy_reactor",
+		"A Second Reactor",
+		"We fitted a second reactor alongside the first.",
+		"A second reactor in parallel. The ship starts with more power. If the first reactor fails, half the plant's generating capacity remains available; sealed sections can reduce it further. The cost is mass and a second watch to maintain.",
+		{
+			"regression": -5
+		},
+		3,
+		"REACTOR"
+	],
+	[
+		"open_array",
+		"A Full Sensor Array",
+		"We fitted the sensor and comm array at full size.",
+		"A full-aperture sensor and communications array. The crew is more likely to make discoveries during flight.",
+		{
+			"ai": 6
+		},
+		2,
+		"SENSOR ARRAY"
+	],
+	[
+		"standing_garden",
+		"A Large Hydroponics Deck",
+		"We built the gardens oversized, past what the run needs.",
+		"Hydroponics sized above the waking population. Food output supports a larger awake crew or a long hold, at a standing cost in mass, power, and water.",
+		{
+			"class": -5
+		},
+		2,
+		"HYDROPONICS"
+	]
+]

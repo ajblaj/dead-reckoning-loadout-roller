@@ -1,0 +1,125 @@
+[
+	[
+		"voyage",
+		"The Long Voyage",
+		"We are bound for one charted star, with orders to reach it and settle. There is nothing else on the sheet.",
+		"No cause of departure is entered in the record. The ship proceeds under standard colonial procedure toward a single charted star.",
+		{
+
+		},
+		"voyage",
+		[]
+	],
+	[
+		"research_mission",
+		"A Research Mission",
+		"We are sent to survey the target system and send home what we find.",
+		"Chartered as a scientific survey. The manifest weights instruments and trained specialists over general settlers, and standing orders place observation and the keeping of records first.",
+		{
+			"regression": -6,
+			"ai": 4
+		},
+		"research",
+		[
+			"research_mission"
+		]
+	],
+	[
+		"fleeing_persecution",
+		"Fleeing Persecution",
+		"We are getting our people out ahead of the order to detain them.",
+		"Departed under threat of state detention. The manifest was assembled inside a standard week; a share of the names on it are pseudonymous.",
+		{
+			"ideo": 8,
+			"class": -5
+		},
+		"persecution",
+		[
+			"fleeing_persecution"
+		]
+	],
+	[
+		"exiled_dissenters",
+		"Exiled Dissenters",
+		"We are put off Earth for our politics, given a ship and a one-way heading.",
+		"A political group removed from Earth by sanctioned exile. The ship was provided by the government it had opposed, in exchange for leaving.",
+		{
+			"ideo": 6,
+			"class": -6
+		},
+		"exile",
+		[
+			"exiled_dissenters"
+		]
+	],
+	[
+		"religious_pilgrimage",
+		"A Religious Pilgrimage",
+		"We are carrying the congregation to settle a world that lives by our beliefs.",
+		"Organized by a single religious community. Berths were assigned by the congregation, and the voyage itself is held to be an act of faith.",
+		{
+			"ideo": 10,
+			"ai": -6
+		},
+		"religious",
+		[
+			"religious_pilgrimage"
+		]
+	],
+	[
+		"corporate_venture",
+		"A Corporate Venture",
+		"We are scouting new franchises and trade routes for the company.",
+		"Launched as a chartered commercial expedition. Crew berths are held against indenture, and the colony is contracted for delivery to a holding company at the destination.",
+		{
+			"class": 10,
+			"ai": 5
+		},
+		"corporate",
+		[
+			"corporate_venture"
+		]
+	],
+	[
+		"refugee_ark",
+		"A Refugee Ark",
+		"We are evacuating who we can reach and looking for ground to set them on.",
+		"Loaded during the evacuation of a failing homeworld. The departing manifest differs from the planned one; berths were filled by who reached the ship in time.",
+		{
+			"regression": 8,
+			"genetic": 6
+		},
+		"refugee",
+		[
+			"refugee_ark"
+		]
+	],
+	[
+		"penal_transport",
+		"A Penal Transport",
+		"We are transporting the sentenced to work their terms off building a colony.",
+		"Operated as a sentence of transportation. About half the manifest is under conviction and the remainder assigned as custodial staff; sentences are commuted by building the colony.",
+		{
+			"class": 10,
+			"ideo": 6
+		},
+		"penal",
+		[
+			"penal_transport"
+		]
+	],
+	[
+		"military_mission",
+		"A Military Mission",
+		"We are assigned to establish and hold a forward outpost.",
+		"Commissioned as a service expedition under standing command. The crew holds rank, and the colony is logged as a mission objective with a completion date.",
+		{
+			"class": 8,
+			"ideo": 6
+		},
+		"military",
+		[
+			"military_mission"
+		]
+	]
+]

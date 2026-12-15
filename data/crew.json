@@ -1,0 +1,75 @@
+[
+	[
+		"engineering_bench",
+		"A Deep Engineering Bench",
+		"We woke a second reactor crew, in case we lose the first.",
+		"The engineering watch is staffed above requirement, with more qualified hands on the reactor than a single shift needs.",
+		{
+			"regression": -8
+		},
+		2
+	],
+	[
+		"medical_corps",
+		"A Standing Clinic",
+		"We woke the medical staff in the first year, ahead of the farm crews.",
+		"The medical complement is woken to full clinic strength, nurses standing the watch beside the medics rather than sleeping the crossing. The clinic keeps its berths through every relief.",
+		{
+			"class": 8
+		},
+		2
+	],
+	[
+		"archivists",
+		"A Corps of Record-Keepers",
+		"We set a team to keep the records by hand, and nothing else.",
+		"A dedicated corps is assigned to hold the records by hand and carry them between watches.",
+		{
+			"regression": -8
+		},
+		2
+	],
+	[
+		"watch_detail",
+		"A Security Detail",
+		"We woke a security detail to keep order aboard.",
+		"A dedicated security detail is woken to hold internal order, standing apart from the duty watch as its own command.",
+		{
+			"class": 8,
+			"ideo": 5
+		},
+		2
+	],
+	[
+		"teaching_corps",
+		"A Corps of Teachers",
+		"We woke the instructors first, to train the crews coming up behind them.",
+		"A corps of instructors is woken first, tasked to train each succeeding watch before it stands.",
+		{
+			"regression": -8
+		},
+		2
+	],
+	[
+		"generalists",
+		"Cross-Trained Generalists",
+		"We woke broad, cross-trained crews instead of deep specialists.",
+		"The crew is woken cross-rated across trades, each hand able to stand more than one station.",
+		{
+			"regression": -7,
+			"class": -5
+		},
+		2
+	],
+	[
+		"quiet_watch",
+		"No Standing Guard",
+		"We woke no guards. Keeping order is the duty watch's job.",
+		"No security detail is woken. Internal order is assigned to the watch on duty as a shared charge.",
+		{
+			"class": -6,
+			"ideo": -5
+		},
+		-1
+	]
+]

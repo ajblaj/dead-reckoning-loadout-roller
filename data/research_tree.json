@@ -1,0 +1,1621 @@
+[
+	{
+		"id": "mission_anomaly_custody",
+		"name": "Project: Restricted Radio Review",
+		"category": "PROJECT",
+		"desc": "The designated reviewers compare the carried radio record with the ship's controlled observation. Only authorized scientists contribute to this study.",
+		"prereq": [],
+		"cost": {"power": 0.0, "food": 0.0, "integrity": 0.0},
+		"project_years": 3,
+		"requires_unlock": true,
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0
+	},
+	{
+		"id": "mission_radio_confirmation",
+		"name": "Project: Radio Candidate Review",
+		"category": "PROJECT",
+		"desc": "Compare the original radio record with the ship's controlled observation. The science bench remains committed until the analysis ends.",
+		"prereq": [],
+		"cost": {"power": 0.0, "food": 0.0, "integrity": 0.0},
+		"project_years": 3,
+		"requires_unlock": true,
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0
+	},
+	{
+		"id": "efficiency_protocols",
+		"name": "Engine: Efficiency Protocols",
+		"category": "ENGINE",
+		"desc": "Tighter power cycling. Reduces ongoing drain.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 18.0
+		},
+		"power_bonus": 0.08,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0
+	},
+	{
+		"id": "fusion_optimization",
+		"name": "Engine: Fusion Optimization",
+		"category": "ENGINE",
+		"desc": "Advanced fusion management. Major power efficiency. Requires Efficiency Protocols. Crew dependency on systems they cannot maintain increases knowledge loss.",
+		"prereq": [
+			"efficiency_protocols"
+		],
+		"cost": {
+			"power": 0.0,
+			"food": 10.0,
+			"integrity": 14.0
+		},
+		"power_bonus": 0.11,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.05,
+		"ai_mod": 0.0,
+		"drift_bump": {
+			"regression": 5
+		}
+	},
+	{
+		"id": "stress_analysis",
+		"name": "Hull: Stress Analysis",
+		"category": "HULL",
+		"desc": "Predictive monitoring reduces unexpected hull failures.",
+		"prereq": [],
+		"cost": {
+			"power": 14.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.07,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0
+	},
+	{
+		"id": "composite_regen",
+		"name": "Hull: Composite Regeneration",
+		"category": "HULL",
+		"desc": "Self-repairing hull composite. Integrity slowly recovers. Requires Stress Analysis.",
+		"prereq": [
+			"stress_analysis"
+		],
+		"cost": {
+			"power": 10.0,
+			"food": 8.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.12,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0
+	},
+	{
+		"id": "pressure_structures",
+		"name": "Hull: Pressure Structures",
+		"category": "HULL",
+		"desc": "Load and seal studies for pressure shells raised on open ground. Requires Stress Analysis.",
+		"prereq": [
+			"stress_analysis"
+		],
+		"cost": {
+			"power": 12.0,
+			"food": 0.0,
+			"integrity": 8.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"special": "After landfall, every colony dome takes seven-tenths of the work-years to raise."
+	},
+	{
+		"id": "community_protocols",
+		"name": "Social: Community Protocols",
+		"category": "SOCIAL",
+		"desc": "Structured engagement reduces factional and class drift. Immediate reduction in AI dependency as human governance alternatives take root.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 10.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": -0.1,
+		"class_mod": -0.09,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"drift_bump": {
+			"ai": -4,
+			"class": -6
+		}
+	},
+	{
+		"id": "cultural_archive",
+		"name": "Social: Cultural Archive",
+		"category": "SOCIAL",
+		"desc": "Knowledge preservation. Slows knowledge loss and maintains genetic records. Requires Community Protocols. INCOMPATIBLE with AI Deep Integration.",
+		"prereq": [
+			"community_protocols"
+		],
+		"cost": {
+			"power": 5.0,
+			"food": 8.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": -0.06,
+		"class_mod": -0.05,
+		"regression_mod": -0.11,
+		"ai_mod": 0.0,
+		"drift_bump": {
+			"regression": -8,
+			"ai": -6
+		},
+		"blocks": [
+			"ai_deep_integration"
+		]
+	},
+	{
+		"id": "ai_diagnostics",
+		"name": "AI Core: Autonomous Diagnostics",
+		"category": "AI",
+		"desc": "AI-assisted maintenance reduces wear — but expands AI operational scope. The AI now sees crew behavior as part of its maintenance remit.",
+		"prereq": [],
+		"cost": {
+			"power": 8.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.06,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.08,
+		"drift_bump": {
+			"ai": 6
+		}
+	},
+	{
+		"id": "ai_deep_integration",
+		"name": "AI Core: Deep Integration",
+		"category": "AI",
+		"desc": "Full AI systems management. Major efficiency gains — the ship physically restructures around AI control. Requires AI Diagnostics. INCOMPATIBLE with Cultural Archive.",
+		"prereq": [
+			"ai_diagnostics"
+		],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 12.0
+		},
+		"power_bonus": 0.09,
+		"food_bonus": 0.06,
+		"ship_only": true,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.06,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.22,
+		"drift_bump": {
+			"ai": 18,
+			"ideo": 8
+		},
+		"blocks": [
+			"cultural_archive"
+		],
+		"special": "Permanent hull modifications. +18 AI drift on activation. Integration cannot be reversed."
+	},
+	{
+		"id": "cryo_suspension",
+		"name": "Cryo: Extended Suspension",
+		"category": "CRYO",
+		"desc": "Deep-freeze cycling cuts deaths from cold, hunger and crowding by 45%. Old age is untouched. Cryo systems under sustained load become unpredictable — individual pods may fail without warning.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 14.0,
+			"integrity": 10.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": -0.04,
+		"ai_mod": 0.0,
+		"special": "Reduces environmental and hereditary death rates by 45%. Old-age deaths are unaffected. In flight: 10% chance each year of losing one colonist in cryo."
+	},
+	{
+		"id": "directed_genetics",
+		"name": "Bio: Directed Genetics",
+		"category": "BIO",
+		"desc": "Embryonic selection and genetic optimization improve birth viability. The ethics debate this opens will not close during the voyage.",
+		"prereq": [],
+		"cost": {
+			"power": 8.0,
+			"food": 6.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.09,
+		"class_mod": 0.0,
+		"regression_mod": -0.05,
+		"ai_mod": 0.0,
+		"drift_bump": {
+			"ideo": 10
+		},
+		"special": "+35% annual births. Ongoing ideological pressure from ethics debate (+0.09 ideo/yr)."
+	},
+	{
+		"id": "embryo_bank",
+		"name": "Bio: Embryo Archive",
+		"category": "BIO",
+		"desc": "Pre-departure embryonic material preserved for emergency genetic restoration. Activating it is costly and irreversible.",
+		"prereq": [
+			"directed_genetics"
+		],
+		"cost": {
+			"power": 0.0,
+			"food": 10.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"special": "Unlocks the embryo bank activation option in flight at genetic diversity of 40% or lower. Full activation restores 40 diversity points once, at a cost of 10 power and 8 food."
+	},
+	{
+		"id": "genetic_optimization",
+		"name": "Bio: Genetic Optimization Program",
+		"category": "BIO",
+		"desc": "Targeted embryo selection maximizes population viability. Ethics debate intensifies. INCOMPATIBLE: Open Genetics Charter.",
+		"prereq": [
+			"directed_genetics"
+		],
+		"cost": {
+			"power": 6.0,
+			"food": 8.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.04,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.12,
+		"class_mod": 0.06,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"genetic_loss_mult": 1.2,
+		"drift_bump": {
+			"ideo": 12,
+			"class": 8
+		},
+		"blocks": [
+			"open_genetics_charter"
+		],
+		"special": "Genetic uniformity increases. +0.12 ideological pressure per year from ethics disputes."
+	},
+	{
+		"id": "open_genetics_charter",
+		"name": "Bio: Open Genetics Charter",
+		"category": "BIO",
+		"desc": "Codifies natural reproductive rights as foundational law. Reduces factional tensions. INCOMPATIBLE: Genetic Optimization.",
+		"prereq": [
+			"directed_genetics"
+		],
+		"cost": {
+			"power": 0.0,
+			"food": 6.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": -0.07,
+		"class_mod": -0.06,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"genetic_loss_mult": 0.85,
+		"drift_bump": {
+			"ideo": -5,
+			"class": -8
+		},
+		"blocks": [
+			"genetic_optimization"
+		]
+	},
+	{
+		"id": "predictive_governance",
+		"name": "AI: Predictive Governance",
+		"category": "AI",
+		"desc": "AI models population behavior to optimize resource policy. Efficient. Each accepted suggestion normalizes AI authority. INCOMPATIBLE: Assembly Rule.",
+		"prereq": [
+			"ai_diagnostics"
+		],
+		"cost": {
+			"power": 10.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.05,
+		"food_bonus": 0.03,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.06,
+		"class_mod": -0.04,
+		"regression_mod": 0.0,
+		"ai_mod": 0.14,
+		"drift_bump": {
+			"ai": 12
+		},
+		"blocks": [
+			"assembly_rule"
+		]
+	},
+	{
+		"id": "assembly_rule",
+		"name": "Social: Assembly Rule Protocols",
+		"category": "SOCIAL",
+		"desc": "Crew assembly becomes the highest decision authority. Slow but legitimate. Reduces class and AI drift. INCOMPATIBLE: Predictive Governance.",
+		"prereq": [
+			"community_protocols"
+		],
+		"cost": {
+			"power": 0.0,
+			"food": 8.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": -0.06,
+		"class_mod": -0.09,
+		"regression_mod": -0.04,
+		"ai_mod": -0.05,
+		"drift_bump": {
+			"class": -10,
+			"ai": -8
+		},
+		"blocks": [
+			"predictive_governance"
+		]
+	},
+	{
+		"id": "enhanced_sensors",
+		"name": "Sensors: Enhanced Array",
+		"category": "SENSORS",
+		"desc": "Advance warning ~10yr out. Unlocks planetary dimension analysis on candidates (requires 40%+ power).",
+		"prereq": [],
+		"cost": {
+			"power": 10.0,
+			"food": 0.0,
+			"integrity": 8.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0
+	},
+	{
+		"id": "deep_scan_array",
+		"name": "Sensors: Deep Scan Array",
+		"category": "SENSORS",
+		"desc": "Improves planetary survey readings and sets the base route shortlist to three candidates. Hull damage and low power still limit readings. Requires Enhanced Array.",
+		"prereq": [
+			"enhanced_sensors"
+		],
+		"cost": {
+			"power": 8.0,
+			"food": 5.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0
+	},
+	{
+		"id": "synthetic_longevity",
+		"senescence_delay_years": 20.0,
+		"name": "Bio: Synthetic Longevity",
+		"category": "BIO",
+		"desc": "Treatments extend active crew's working lives. Experienced hands remain aboard longer, while younger crew wait for their posts.",
+		"prereq": [],
+		"cost": {
+			"power": 10.0,
+			"food": 12.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.07,
+		"regression_mod": -0.04,
+		"ai_mod": 0.0,
+		"drift_bump": {
+			"class": 8
+		},
+		"special": "Delays age-related mortality by 20 years. Slows knowledge loss and increases class division. Unlocks the Gerontocracy event in flight from year 100."
+	},
+	{
+		"id": "memory_encoding",
+		"name": "Social: Memory Encoding",
+		"category": "SOCIAL",
+		"desc": "Cultural knowledge encoded into music, art, and ritual -- resilient against loss but vulnerable to drift.",
+		"prereq": [
+			"community_protocols"
+		],
+		"cost": {
+			"power": 5.0,
+			"food": 10.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.04,
+		"class_mod": 0.0,
+		"regression_mod": -0.12,
+		"ai_mod": 0.0,
+		"drift_bump": {
+			"regression": -10
+		},
+		"special": "At ideological drift >60: encoded knowledge begins changing meaning. The ritual persists. The content does not."
+	},
+	{
+		"id": "distributed_consciousness",
+		"name": "AI: Distributed Consciousness",
+		"category": "AI",
+		"desc": "Crew cognitive patterns preserved as distributed impressions in the AI substrate. Knowledge survives death. The impressions have opinions about what to do with that knowledge.",
+		"prereq": [
+			"ai_diagnostics"
+		],
+		"cost": {
+			"power": 12.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": -0.06,
+		"ai_mod": 0.15,
+		"drift_bump": {
+			"ai": 14
+		},
+		"special": "At AI drift >65: preserved impressions begin generating autonomous responses. The dead crew members have suggestions."
+	},
+	{
+		"id": "closed_loop_ecology",
+		"name": "Bio: Closed-Loop Ecology",
+		"category": "BIO",
+		"desc": "A sealed ecology cuts ambient food loss by nearly half. The loop is balanced for the launch complement and depends on life support. If it breaks, it cannot be restored.",
+		"prereq": [],
+		"cost": {
+			"power": 15.0,
+			"food": 0.0,
+			"integrity": 10.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.15,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"special": "Ambient food loss cut by nearly half while the loop holds. It breaks for good if life support falls below 30%, or if the complement runs over the founding manifest for five years together. A broken loop leaves the ship losing food FASTER than one that never sealed the deck: the growing beds it replaced are gone."
+	},
+	{
+		"id": "deep_cryo",
+		"name": "Cryo: Deep Cryo Protocol",
+		"category": "CRYO",
+		"desc": "Near-zero metabolic suspension reduces food and power use. Equipment wears faster, and more decisions fall to the AI.",
+		"prereq": [
+			"cryo_suspension"
+		],
+		"cost": {
+			"power": 0.0,
+			"food": 8.0,
+			"integrity": 12.0
+		},
+		"power_bonus": 0.12,
+		"food_bonus": 0.08,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.1,
+		"drift_bump": {
+			"ai": 10,
+			"regression": 5
+		},
+		"special": "Increases normal wear on the reactor, drive, cryo, life support and growing decks by 50%. Dependence on the AI increases."
+	},
+	{
+		"id": "route_mapping",
+		"name": "Nav: Route Mapping",
+		"category": "NAVIGATION",
+		"desc": "Transit anomaly pre-detection. Reveals route type and anomaly notes before course is committed.",
+		"prereq": [],
+		"cost": {
+			"power": 6.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0
+	},
+	{
+		"id": "spectral_analysis",
+		"name": "Nav: Spectral Analysis",
+		"category": "NAVIGATION",
+		"desc": "+20% confidence on all nav candidates. Star type becomes legible in survey data.",
+		"prereq": [],
+		"cost": {
+			"power": 8.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0
+	},
+	{
+		"id": "deep_range_survey",
+		"name": "Nav: Deep Range Survey",
+		"category": "NAVIGATION",
+		"desc": "Sets the base route shortlist to three candidates. Requires Spectral Analysis.",
+		"prereq": [
+			"spectral_analysis"
+		],
+		"cost": {
+			"power": 12.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0
+	},
+	{
+		"id": "interstellar_efficiency",
+		"name": "Nav: Interstellar Efficiency",
+		"category": "NAVIGATION",
+		"desc": "Fusion drive optimization reduces transit years by 15%. Requires Efficiency Protocols.",
+		"prereq": [
+			"efficiency_protocols"
+		],
+		"cost": {
+			"power": 10.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0
+	},
+	{
+		"id": "stellar_cartography_ai",
+		"name": "AI: Stellar Cartography",
+		"category": "AI",
+		"desc": "AI navigation analysis produces route candidates with exact habitability readings. Previously scouted destinations retain their survey estimates. Completing the research increases AI integration and strengthens its yearly growth.",
+		"prereq": [
+			"ai_diagnostics"
+		],
+		"cost": {
+			"power": 10.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.06,
+		"drift_bump": {
+			"ai": 6
+		}
+	},
+	{
+		"id": "xenobiology_study",
+		"name": "Field: Xenobiology Study",
+		"category": "FIELD",
+		"desc": "Analysis of non-human structural biology recovered from alien ruins. Applicable to crop viability and synthetic nutrition. Unlocked by investigating alien structures.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 8.0,
+			"integrity": 0.0
+		},
+		"project_years": 12,
+		"power_bonus": 0.0,
+		"food_bonus": 0.07,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.04,
+		"class_mod": 0.0,
+		"regression_mod": -0.05,
+		"ai_mod": 0.0,
+		"drift_bump": {
+			"ideo": 6
+		},
+		"special": "Must investigate alien ruins first. Ongoing ideological pressure as crew debates its implications."
+	},
+	{
+		"id": "salvaged_propulsion",
+		"name": "Field: Salvaged Propulsion Data",
+		"category": "FIELD",
+		"desc": "Engine schematics recovered from a derelict vessel. The engineering team has spent years translating notation from a different design lineage. It works. Unlocked by investigating a derelict ship.",
+		"prereq": [],
+		"cost": {
+			"power": 12.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"project_years": 10,
+		"power_bonus": 0.09,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"special": "Must recover logs from a derelict vessel first."
+	},
+	{
+		"id": "void_cartography",
+		"name": "Field: Void Cartography",
+		"category": "FIELD",
+		"desc": "Gravitational void corridors allow transit without powered acceleration. The AI flags the technique as risky. The engineers say it is elegant. Unlocked by mapping a gravitational anomaly.",
+		"prereq": [],
+		"cost": {
+			"power": 8.0,
+			"food": 0.0,
+			"integrity": 6.0
+		},
+		"project_years": 12,
+		"power_bonus": 0.06,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.05,
+		"drift_bump": {
+			"ai": 4
+		},
+		"special": "Must chart a gravitational anomaly in transit first."
+	},
+	{
+		"id": "crisis_medicine",
+		"name": "Field: Crisis Medicine",
+		"category": "FIELD",
+		"desc": "Improvised triage and isolation protocols developed during a shipboard pathogen outbreak.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 10.0,
+			"integrity": 0.0
+		},
+		"project_years": 8,
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": -0.04,
+		"ai_mod": 0.0,
+		"special": "Reduces annual death rate by 20%. Unlocked by choosing FULL QUARANTINE -- DEVELOP PROTOCOLS during a pathogen outbreak."
+	},
+	{
+		"id": "drive_harmonics",
+		"name": "Project: Drive Harmonics Study",
+		"category": "PROJECT",
+		"desc": "A standing study of drive resonance under interstellar load. Decades of logged burns reduced to a cleaner power curve.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"project_years": 24,
+		"power_bonus": 0.05,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": -0.02,
+		"ai_mod": 0.0,
+		"special": "Standing science-team study. Pace follows awake adult science staff, knowledge retention, and class cohesion.",
+		"programme_events": [
+			"research_drive_sweep",
+			"research_drive_application",
+			"research_drive_mounts"
+		]
+	},
+	{
+		"id": "closed_loop_agronomy",
+		"name": "Project: Closed-Loop Agronomy",
+		"category": "PROJECT",
+		"desc": "Generation-length crop-rotation trials inside the sealed hull, logged harvest by harvest. The rotations that survive become doctrine.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"project_years": 20,
+		"power_bonus": 0.0,
+		"food_bonus": 0.06,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": -0.02,
+		"ai_mod": 0.0,
+		"special": "Standing science-team study. Pace follows awake adult science staff, knowledge retention, and class cohesion.",
+		"programme_events": [
+			"research_agronomy_trial",
+			"research_agronomy_application",
+			"research_agronomy_blight"
+		]
+	},
+	{
+		"id": "hull_fatigue_atlas",
+		"name": "Project: Hull Fatigue Atlas",
+		"category": "PROJECT",
+		"desc": "A weld-by-weld map of hull aging, compiled from decades of micrometeorite strikes and thermal cycling. Repairs go where the atlas says.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"project_years": 30,
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.05,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"special": "Standing science-team study. Pace follows awake adult science staff, knowledge retention, and class cohesion.",
+		"programme_events": [
+			"research_hull_samples",
+			"research_hull_application",
+			"research_hull_brace_load"
+		]
+	},
+	{
+		"id": "reactor_rod_replacement",
+		"name": "Maint: First-Wall Replacement",
+		"category": "MAINTENANCE",
+		"desc": "Scheduled first-wall replacement offsets neutron wear and extends reactor life. Cuts reactor decay 40%.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 12.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0
+	},
+	{
+		"id": "engine_overhaul",
+		"name": "Maint: Engine Overhaul Protocol",
+		"category": "MAINTENANCE",
+		"desc": "Scheduled thrust-assembly overhauls keep the drive within spec. Cuts engine decay 40%.",
+		"prereq": [],
+		"cost": {
+			"power": 10.0,
+			"food": 0.0,
+			"integrity": 6.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0
+	},
+	{
+		"id": "bridge_ai_reflash",
+		"name": "Maint: Bridge AI Reflash",
+		"category": "MAINTENANCE",
+		"desc": "Periodic navigation-AI firmware resets reduce bridge decay by 40%. AI drift rises slightly each year.",
+		"prereq": [],
+		"cost": {
+			"power": 8.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.03
+	},
+	{
+		"id": "cryo_pod_retrofit",
+		"name": "Maint: Cryo Pod Retrofit",
+		"category": "MAINTENANCE",
+		"desc": "Individual pod retrofit + pressure-valve replacement extends stasis reliability. Cuts cryo decay 40%.",
+		"prereq": [],
+		"cost": {
+			"power": 6.0,
+			"food": 0.0,
+			"integrity": 8.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0
+	},
+	{
+		"id": "ls_biofilter_rotation",
+		"name": "Maint: LS Biofilter Rotation",
+		"category": "MAINTENANCE",
+		"desc": "Rotating air + water biofilters extends life-support service life. Cuts life-support decay 40%.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 10.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0
+	},
+	{
+		"id": "hull_welding_protocols",
+		"name": "Maint: Hull Welding Protocols",
+		"category": "MAINTENANCE",
+		"desc": "Structured microfracture welding rounds extend hull integrity. Cuts hull decay 40%.",
+		"prereq": [],
+		"cost": {
+			"power": 10.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0
+	},
+	{
+		"id": "hydroponic_optimization",
+		"name": "Bio: Hydroponic Yield Optimization",
+		"category": "BIO",
+		"desc": "Tuned light cycles + nutrient mix tighten the grow loops. Cut food decay rate, modest ongoing yield gain.",
+		"prereq": [],
+		"cost": {
+			"power": 6.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.05,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"special": "+0.05 FOOD points per year."
+	},
+	{
+		"id": "vertical_aquaculture",
+		"name": "Bio: Vertical Aquaculture",
+		"category": "BIO",
+		"desc": "Stacked tilapia + algae loops convert lighting power into protein. Higher upfront power cost, larger food yield. Requires Hydroponic Optimization.",
+		"prereq": [
+			"hydroponic_optimization"
+		],
+		"cost": {
+			"power": 14.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": -0.04,
+		"food_bonus": 0.1,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"special": "+0.10 FOOD points per year. Uses 0.04 POWER points per year in flight."
+	},
+	{
+		"id": "coolant_flow",
+		"shipboard_only": true,
+		"name": "Project: Coolant Flow Survey",
+		"category": "PROJECT",
+		"desc": "Map pressure losses through the reactor loop. The measurements can guide repairs without replacing every worn section. Redirecting flow puts more load on the joints that remain.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"project_years": 16,
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"programme_events": [
+			"research_coolant_flow_trial",
+			"research_coolant_flow_application",
+			"research_coolant_flow_followup",
+			"research_coolant_flow_limited"
+		]
+	},
+	{
+		"id": "spare_parts_metrology",
+		"shipboard_only": true,
+		"name": "Project: Spare-Parts Metrology",
+		"category": "PROJECT",
+		"desc": "Measure salvaged and fabricated parts against working assemblies. Shared tolerances let more hands make repairs. A central inspection bench gives its keepers control over which repairs proceed.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"project_years": 18,
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"programme_events": [
+			"research_spare_parts_metrology_trial",
+			"research_spare_parts_metrology_application",
+			"research_spare_parts_metrology_followup",
+			"research_spare_parts_metrology_limited"
+		]
+	},
+	{
+		"id": "apprenticeship_methods",
+		"shipboard_only": true,
+		"name": "Project: Apprenticeship Methods",
+		"category": "PROJECT",
+		"desc": "Compare repairs taught by demonstration with repairs taught from the manual. The study can spread working knowledge beyond a few specialists, or strengthen their hold on instruction.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"project_years": 14,
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"programme_events": [
+			"research_apprenticeship_methods_trial",
+			"research_apprenticeship_methods_application",
+			"research_apprenticeship_methods_followup",
+			"research_apprenticeship_methods_limited"
+		]
+	},
+	{
+		"id": "ration_metabolism",
+		"shipboard_only": true,
+		"name": "Project: Ration Metabolism",
+		"category": "PROJECT",
+		"desc": "Compare food issues with the work crew perform. The findings can recover useful food from stores and change how portions are assigned. Work-based portions can become a claim to rank.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"project_years": 15,
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"programme_events": [
+			"research_ration_metabolism_trial",
+			"research_ration_metabolism_application",
+			"research_ration_metabolism_followup",
+			"research_ration_metabolism_limited"
+		]
+	},
+	{
+		"id": "water_trace_assay",
+		"notes_unlocks_proposal": true,
+		"shipboard_only": true,
+		"name": "Project: Water Trace Assay",
+		"category": "PROJECT",
+		"desc": "Follow dissolved residues through the recycler. Samples can identify a contaminated branch and spare the rest of the loop from a purge. A temporary bypass still needs cleaning.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"project_years": 14,
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"programme_events": [
+			"research_water_trace_assay_trial",
+			"research_water_trace_assay_application",
+			"research_water_trace_assay_followup",
+			"research_water_trace_assay_limited"
+		],
+		"requires_unlock": true
+	},
+	{
+		"id": "wake_recovery",
+		"notes_unlocks_proposal": true,
+		"shipboard_only": true,
+		"name": "Project: Wake Recovery Study",
+		"category": "PROJECT",
+		"desc": "Compare pod readings with what medics observe after thaw. The findings can improve recovery checks. Keeping that knowledge with a few specialists creates another scarce qualification.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"project_years": 18,
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"programme_events": [
+			"research_wake_recovery_trial",
+			"research_wake_recovery_application",
+			"research_wake_recovery_followup",
+			"research_wake_recovery_limited"
+		],
+		"requires_unlock": true
+	},
+	{
+		"id": "watch_sleep",
+		"notes_unlocks_proposal": true,
+		"shipboard_only": true,
+		"name": "Project: Watch Sleep Study",
+		"category": "PROJECT",
+		"desc": "Measure interruptions during off-watch sleep. Protected rest can reduce errors. Handing the displaced duties to the AI also leaves less work for people to practise.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"project_years": 16,
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"programme_events": [
+			"research_watch_sleep_trial",
+			"research_watch_sleep_application",
+			"research_watch_sleep_followup",
+			"research_watch_sleep_limited"
+		],
+		"requires_unlock": true
+	},
+	{
+		"id": "automation_audit",
+		"notes_unlocks_proposal": true,
+		"shipboard_only": true,
+		"name": "Project: Automation Audit",
+		"category": "PROJECT",
+		"desc": "Test AI recommendations against decisions held back from the model. Independent checks can reduce dependence. A live trial can save power while teaching the model to favour compliant crews.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"project_years": 20,
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"programme_events": [
+			"research_automation_audit_trial",
+			"research_automation_audit_application",
+			"research_automation_audit_followup",
+			"research_automation_audit_limited"
+		],
+		"requires_unlock": true
+	},
+	{
+		"id": "scrubber_cultures",
+		"shipboard_only": true,
+		"name": "Project: Scrubber Cultures",
+		"category": "PROJECT",
+		"desc": "Compare cultures from newly planted material with the organisms in working filters. Selected cultures can restore scrubber performance. Their behaviour in the condensate circuit needs a separate decision.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"project_years": 18,
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"programme_events": [
+			"research_scrubber_cultures_trial",
+			"research_scrubber_cultures_application",
+			"research_scrubber_cultures_followup",
+			"research_scrubber_cultures_limited"
+		],
+		"requires_unlock": true
+	},
+	{
+		"id": "radiation_dosimetry",
+		"shipboard_only": true,
+		"name": "Project: Radiation Dosimetry",
+		"category": "PROJECT",
+		"desc": "Test recovered shielding material beside the ship's existing plates. A dose map can guide shielding repairs. Publishing it lets the crew compare their stations; keeping it in maintenance leaves that judgement with the engineers.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"project_years": 20,
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"programme_events": [
+			"research_radiation_dosimetry_trial",
+			"research_radiation_dosimetry_application",
+			"research_radiation_dosimetry_followup",
+			"research_radiation_dosimetry_limited"
+		],
+		"requires_unlock": true
+	},
+	{
+		"id": "sensor_crosschecks",
+		"notes_unlocks_proposal": true,
+		"shipboard_only": true,
+		"name": "Project: Sensor Cross-Checks",
+		"category": "PROJECT",
+		"desc": "Compare the recovered observatory survey with independent ship readings. The study can distinguish calibration faults from outside signals. Letting the AI choose the reference also gives it the last word on a contact.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"project_years": 17,
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"programme_events": [
+			"research_sensor_crosschecks_trial",
+			"research_sensor_crosschecks_application",
+			"research_sensor_crosschecks_followup",
+			"research_sensor_crosschecks_limited"
+		],
+		"requires_unlock": true
+	},
+	{
+		"id": "archive_checksums",
+		"notes_unlocks_proposal": true,
+		"shipboard_only": true,
+		"name": "Project: Archive Checksums",
+		"category": "PROJECT",
+		"desc": "Study the recovered relay's checks against the ship's copies. Distributed verification can recover damaged records and spread knowledge. Choosing one master makes discrepancies easier to settle and easier to erase.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"project_years": 19,
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"programme_events": [
+			"research_archive_checksums_trial",
+			"research_archive_checksums_application",
+			"research_archive_checksums_followup",
+			"research_archive_checksums_limited"
+		],
+		"requires_unlock": true
+	},
+	{
+		"id": "ground_soil_chemistry",
+		"name": "Ground Study: Soil and Water Chemistry",
+		"category": "GROUND",
+		"desc": "Sample the soil and the water at every field and well, season by season. The record shows which ground to plant and what each crop needs added.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"project_years": 12,
+		"bench_works": 1,
+		"ground_effect": {
+			"kind": "food_mult",
+			"amount": 1.08
+		}
+	},
+	{
+		"id": "ground_ore_survey",
+		"name": "Ground Study: Ore and Materials Survey",
+		"category": "GROUND",
+		"desc": "Walk the ground around the colony with drills and a field assay kit. Repair crews learn where to find stone, clay and metal close to the works.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"project_years": 14,
+		"bench_works": 1,
+		"ground_effect": {
+			"kind": "upkeep_works",
+			"amount": 1.0
+		}
+	},
+	{
+		"id": "ground_native_biochemistry",
+		"name": "Ground Study: Native Biochemistry",
+		"category": "GROUND",
+		"desc": "Culture what lives in the local soil and water and test it against human tissue. The clinic learns which exposures make people sick and how to treat them.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"project_years": 16,
+		"bench_works": 1,
+		"ground_gate": {
+			"min_habitability": 35
+		},
+		"ground_effect": {
+			"kind": "care_mult",
+			"amount": 0.9
+		}
+	},
+	{
+		"id": "ground_storm_record",
+		"name": "Ground Study: Climate and Storm Record",
+		"category": "GROUND",
+		"desc": "Keep a weather station running and log every storm, quake and pressure drop. The record gives the colony hours of warning before a strike.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"project_years": 10,
+		"bench_works": 1,
+		"ground_gate": {
+			"requires_catastrophe": true
+		},
+		"ground_effect": {
+			"kind": "storm_share_mult",
+			"amount": 0.6
+		}
+	},
+	{
+		"id": "ground_power_siting",
+		"name": "Ground Study: Power Siting Survey",
+		"category": "GROUND",
+		"desc": "Measure sunlight, wind, heat flow and tides at every candidate site. The grid crews move the plant to the ground that gives the most.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"project_years": 10,
+		"bench_works": 1,
+		"ground_effect": {
+			"kind": "power_mult",
+			"amount": 1.1
+		}
+	},
+	{
+		"id": "ground_water_reclamation",
+		"name": "Ground Study: Water Reclamation",
+		"category": "GROUND",
+		"desc": "Trace the water from every well to every drain and fix each leak and loss. The colony needs less water for the same people and fields.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"project_years": 12,
+		"bench_works": 1,
+		"ground_gate": {
+			"requires_water_short": true
+		},
+		"ground_effect": {
+			"kind": "water_demand_mult",
+			"amount": 0.85
+		}
+	},
+	{
+		"id": "ground_heat_air_loss",
+		"name": "Ground Study: Shelter Heat and Air Loss",
+		"category": "GROUND",
+		"desc": "Measure where the shelters lose heat and air to this hostile world and seal each leak. Life support then draws less power.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"project_years": 12,
+		"bench_works": 1,
+		"ground_gate": {
+			"max_habitability": 50
+		},
+		"ground_effect": {
+			"kind": "world_power_mult",
+			"amount": 0.85
+		}
+	},
+	{
+		"id": "ground_maternal_care",
+		"name": "Ground Study: Maternal and Infant Care",
+		"category": "GROUND",
+		"desc": "Follow every pregnancy and every newborn through the first years on this world. The clinic learns what local conditions do to mothers and infants, and fewer pregnancies are lost.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"project_years": 14,
+		"bench_works": 1,
+		"ground_effect": {
+			"kind": "birth_mult",
+			"amount": 1.1
+		}
+	},
+	{
+		"id": "ground_family_census",
+		"name": "Ground Study: Family Line Census",
+		"category": "GROUND",
+		"desc": "Record every family line in the colony and tell couples how closely they are related. Fewer children are born to close relatives.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"project_years": 16,
+		"bench_works": 1,
+		"ground_effect": {
+			"kind": "gene_loss_mult",
+			"amount": 0.88
+		}
+	},
+	{
+		"id": "ground_recover_lost",
+		"name": "Ground Study: Recover a Lost Study",
+		"category": "GROUND",
+		"desc": "Rebuild a method nobody can teach any more from the archive, the survivors' notes and trial and error. The work is slow and takes more hands than any other study.",
+		"prereq": [],
+		"cost": {
+			"power": 0.0,
+			"food": 0.0,
+			"integrity": 0.0
+		},
+		"power_bonus": 0.0,
+		"food_bonus": 0.0,
+		"integrity_bonus": 0.0,
+		"ideo_mod": 0.0,
+		"class_mod": 0.0,
+		"regression_mod": 0.0,
+		"ai_mod": 0.0,
+		"project_years": 24,
+		"bench_works": 2,
+		"ground_gate": {
+			"requires_lapsed": true
+		},
+		"ground_effect": {
+			"kind": "recover_lapsed"
+		},
+		"repeat_years_mult": 0.5,
+		"apprentices": {
+			"pace_mult": 1.5,
+			"bench_works": 1,
+			"dissent_faction": "deck",
+			"dissent": 2.5,
+			"regression": 0.4
+		}
+	}
+]

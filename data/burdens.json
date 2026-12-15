@@ -1,0 +1,84 @@
+[
+	[
+		"thin_manifest",
+		"A Thin Crew",
+		"We left berths empty and woke fewer specialists to fill them.",
+		"The ship launches below planned complement; specialist berths were the first cut.",
+		{
+			"regression": 8
+		},
+		-2
+	],
+	[
+		"rushed_fit_out",
+		"A Rushed Fit-Out",
+		"We sealed the hull to make the launch date, welds still on the list.",
+		"The hull was sealed to meet a launch date, with a backlog of welds signed off by eye instead of stress-tested.",
+		{
+			"regression": 7,
+			"class": 5
+		},
+		-2
+	],
+	[
+		"screened_too_hard",
+		"A Narrow Gene Pool",
+		"We screened the crew hard on genetics. The pool came out narrow.",
+		"The crew was screened against a strict genetic standard before launch, leaving the gene pool with little diversity to draw on.",
+		{
+			"genetic": 12
+		},
+		-3
+	],
+	[
+		"cracked_creed",
+		"A Divided Command",
+		"We settled who commands over written objections that still stand.",
+		"Command was imposed at launch over standing objection; part of the complement never assented.",
+		{
+			"ideo": 6
+		},
+		-1
+	],
+	[
+		"quiet_core",
+		"Automated Scheduling",
+		"We handed cryo and power scheduling to the core, to run a ship we are too few to crew by hand.",
+		"The complement launches below what a hand-run ship needs; the core takes over its scheduling to close the gap.",
+		{
+			"ai": 8
+		},
+		-2
+	],
+	[
+		"no_standing_head",
+		"No One In Command",
+		"We launched with no one named to command. The chair is empty in the log.",
+		"The command structure was left unfilled at launch; no line of succession was set.",
+		{
+			"ideo": -6,
+			"class": -6
+		},
+		-1
+	],
+	[
+		"borrowed_pool",
+		"A Single-Source Gene Stock",
+		"We filled the gene stock late, from a single source.",
+		"The gene stock traces to a single source; the lines run narrower than the manifest planned for.",
+		{
+			"genetic": 9
+		},
+		-2
+	],
+	[
+		"idle_bench",
+		"Shallow Trades",
+		"We launched the trades one deep where the plan called for two.",
+		"Each specialist trade launches one qualified hand deep, with no second in reserve.",
+		{
+			"regression": 9
+		},
+		-2
+	]
+]
